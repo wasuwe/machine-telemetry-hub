@@ -210,3 +210,7 @@ CI runs gofmt, vet, race tests, build, and staticcheck on every push.
 - Read real machine data from MQTT or OPC UA instead of the simulator
 - Store history in PostgreSQL / TimescaleDB and show trends
 - Reset counters per shift and record downtime reason codes
+
+## Author
+
+Built by Wasu W. ([@wasuwe](https://github.com/wasuwe)).
